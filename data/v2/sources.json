@@ -1,0 +1,16 @@
+{
+  "ArsPoetica": {
+    "url": "https://huggingface.co/datasets/inkoziev/ArsPoetica",
+    "revision": "3b860d3e595bba9846d6bda61fbf6d1afe33ea07",
+    "sha256": "f81ae85bd40d349c1419a10aa584c681c607635b3f03319e4f949bddb61e7754"
+  },
+  "RIFMA": {
+    "url": "https://github.com/Koziev/Rifma",
+    "sha256": "4b922da8f2785edf81a615a182391cad229029c36259a2ae9ba986bfabb3176a"
+  },
+  "sft_rows": 2179,
+  "sft_poems": 801,
+  "calibration_rows": 80,
+  "filter": "4 строки, 8/9 слогов, gold meter >= 0.76, обе рифмы >= 0.6; исключены строки калибровки",
+  "split": "Полные произведения разделены до генерации тем; общий текст строф дедуплицирован"
+}

@@ -1,0 +1,20 @@
+{
+  "meter": 0.7563536026615411,
+  "rhyme": 0.5925889988474501,
+  "rhyme_pair_1": 0.6126984126984126,
+  "rhyme_pair_2": 0.702777777777778,
+  "topic": 0.5337271777292093,
+  "meaning": 0.7452301466608668,
+  "judge_coherence": 0.6910736623250067,
+  "judge_topic": 0.8100532608652266,
+  "language": 0.9954656862745098,
+  "diversity": 0.9208299784151178,
+  "novelty": 0.998015873015873,
+  "format": 1.0,
+  "syllable_accuracy": 0.9166666666666666,
+  "all_lines_correct_syllables": 0.9166666666666666,
+  "both_rhyme_pairs": 0.5833333333333334,
+  "strict_format": 1.0,
+  "stress_coverage": 1.0,
+  "reward": 0.4730261207128558
+}

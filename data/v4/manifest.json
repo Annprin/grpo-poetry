@@ -1,0 +1,18 @@
+{
+  "source": "Те же темы, что зафиксированы в data/v2; добавлены два постоянных образца формы",
+  "few_shot": "poetry_v2/fewshot.py, одинаковый контекст до и после RL",
+  "splits": {
+    "train": {
+      "rows": 5790,
+      "sha256": "b541960bf3ac540647a188eb8bf3e69a617846ed942a52791d97462fe4835bd4"
+    },
+    "validation": {
+      "rows": 24,
+      "sha256": "ba70083b77e25c5d4c75919a399437ad4ff4740fd41f0a53cb49da2cdf7f1359"
+    },
+    "final_test": {
+      "rows": 72,
+      "sha256": "2154721976e0dd04d60f7aed63c9e5b29c288d6d8429b88ece185a7412638482"
+    }
+  }
+}

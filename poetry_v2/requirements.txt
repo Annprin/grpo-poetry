@@ -1,0 +1,2 @@
+# Дополнительно к requirements.txt в корне, для 4-битной 7B.
+bitsandbytes==0.47.0

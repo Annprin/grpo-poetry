@@ -1,0 +1,5 @@
+{
+  "initial_lora_B": "zero by PEFT init_lora_weights=True",
+  "trained_B_max_abs": 0.0018869660561904311,
+  "trained_B_nonzero_values": 11165696
+}

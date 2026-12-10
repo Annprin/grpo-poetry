@@ -1,0 +1,422 @@
+{
+  "kind": "LLM pairwise, same frozen judge, first seed of all 24 test topics, both orders",
+  "model": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+  "revision": "bdd404162d94997f390efbfa660eb3f21cbbc81d",
+  "rubric": "Сравни два русских четверостишия по смыслу, естественности языка и соответствию теме. Игнорируй рифму и ритм. Проверь, что фразы грамматически и логически связаны, образы понятны, а заданная тема раскрыта. Не оправдывай случайные словосочетания метафорой. Ответ: 0 — качество одинаковое, 1 — лучше A, 2 — лучше B. Ответь только цифрой.",
+  "frozen_sha256": "00f89407475a7e502ea6bff4f6e8977307766dc423d8236040c68f59d53d6846",
+  "mean_preference_for_grpo": -0.013987728551787537,
+  "positive_topics": 7,
+  "negative_topics": 13,
+  "order_consistent_topics": 15,
+  "topics": 24,
+  "details": [
+    {
+      "topic": "маяк на далёком мысе",
+      "id": "char-final_test-0000",
+      "seed": 7919,
+      "probabilities_sft_grpo": [
+        0.00029594192164950073,
+        0.999652624130249,
+        5.1426992285996675e-05
+      ],
+      "probabilities_grpo_sft": [
+        7.759425352560356e-05,
+        0.08509243279695511,
+        0.9148299098014832
+      ],
+      "preference_for_grpo": -0.9146693370712455,
+      "order_consistent": true
+    },
+    {
+      "topic": "тишина пустой библиотеки",
+      "id": "char-final_test-0001",
+      "seed": 8019,
+      "probabilities_sft_grpo": [
+        0.00013553432654589415,
+        0.2450518012046814,
+        0.7548127174377441
+      ],
+      "probabilities_grpo_sft": [
+        0.0015388090396299958,
+        0.9032584428787231,
+        0.09520273655653
+      ],
+      "preference_for_grpo": 0.658908311277628,
+      "order_consistent": true
+    },
+    {
+      "topic": "первый день в новом доме",
+      "id": "char-final_test-0002",
+      "seed": 8119,
+      "probabilities_sft_grpo": [
+        0.9999991655349731,
+        4.450848507531191e-07,
+        3.059020627915743e-07
+      ],
+      "probabilities_grpo_sft": [
+        0.9999991655349731,
+        4.450848507531191e-07,
+        3.059020627915743e-07
+      ],
+      "preference_for_grpo": 0.0,
+      "order_consistent": true
+    },
+    {
+      "topic": "потерянный ключ",
+      "id": "char-final_test-0003",
+      "seed": 8219,
+      "probabilities_sft_grpo": [
+        0.005911068059504032,
+        0.994088888168335,
+        7.688702652330903e-08
+      ],
+      "probabilities_grpo_sft": [
+        0.0002891587500926107,
+        0.9767400622367859,
+        0.02297072485089302
+      ],
+      "preference_for_grpo": -0.020159736947707785,
+      "order_consistent": false
+    },
+    {
+      "topic": "сад после ночной грозы",
+      "id": "char-final_test-0004",
+      "seed": 8319,
+      "probabilities_sft_grpo": [
+        0.0001603770797373727,
+        0.8931661248207092,
+        0.1066734790802002
+      ],
+      "probabilities_grpo_sft": [
+        0.002563181798905134,
+        0.9125558733940125,
+        0.08488091826438904
+      ],
+      "preference_for_grpo": 0.02059115469455719,
+      "order_consistent": false
+    },
+    {
+      "topic": "рыбак перед рассветом",
+      "id": "char-final_test-0005",
+      "seed": 8419,
+      "probabilities_sft_grpo": [
+        0.8916130661964417,
+        0.09397532790899277,
+        0.014411583542823792
+      ],
+      "probabilities_grpo_sft": [
+        0.8916130661964417,
+        0.09397532790899277,
+        0.014411583542823792
+      ],
+      "preference_for_grpo": 0.0,
+      "order_consistent": true
+    },
+    {
+      "topic": "свет в окне незнакомого дома",
+      "id": "char-final_test-0006",
+      "seed": 8519,
+      "probabilities_sft_grpo": [
+        0.00045491900527849793,
+        0.932029128074646,
+        0.06751596927642822
+      ],
+      "probabilities_grpo_sft": [
+        0.0004623616405297071,
+        0.34848394989967346,
+        0.6510536670684814
+      ],
+      "preference_for_grpo": -0.5835414379835129,
+      "order_consistent": true
+    },
+    {
+      "topic": "долгожданное примирение",
+      "id": "char-final_test-0007",
+      "seed": 8619,
+      "probabilities_sft_grpo": [
+        0.003004171885550022,
+        0.8329735994338989,
+        0.16402222216129303
+      ],
+      "probabilities_grpo_sft": [
+        0.00039889506297186017,
+        0.18235275149345398,
+        0.8172483444213867
+      ],
+      "preference_for_grpo": -0.6519234851002693,
+      "order_consistent": true
+    },
+    {
+      "topic": "старые часы на стене",
+      "id": "char-final_test-0008",
+      "seed": 8719,
+      "probabilities_sft_grpo": [
+        0.015906378626823425,
+        0.9840928316116333,
+        8.183014301721414e-07
+      ],
+      "probabilities_grpo_sft": [
+        3.277081486885436e-05,
+        0.5621580481529236,
+        0.43780913949012756
+      ],
+      "preference_for_grpo": -0.42987155232370355,
+      "order_consistent": false
+    },
+    {
+      "topic": "лодочная пристань весной",
+      "id": "char-final_test-0009",
+      "seed": 8819,
+      "probabilities_sft_grpo": [
+        0.01125735230743885,
+        0.7892013192176819,
+        0.1995413452386856
+      ],
+      "probabilities_grpo_sft": [
+        0.022860165685415268,
+        0.972038984298706,
+        0.005100792273879051
+      ],
+      "preference_for_grpo": 0.18863910902291536,
+      "order_consistent": false
+    },
+    {
+      "topic": "неожиданный звонок старого друга",
+      "id": "char-final_test-0010",
+      "seed": 8919,
+      "probabilities_sft_grpo": [
+        0.000143302051583305,
+        0.20178431272506714,
+        0.7980724573135376
+      ],
+      "probabilities_grpo_sft": [
+        0.0007449759868904948,
+        0.8169654011726379,
+        0.18228963017463684
+      ],
+      "preference_for_grpo": 0.6154819577932358,
+      "order_consistent": true
+    },
+    {
+      "topic": "следы на свежем песке",
+      "id": "char-final_test-0011",
+      "seed": 9019,
+      "probabilities_sft_grpo": [
+        0.005730815231800079,
+        0.7505887150764465,
+        0.24368047714233398
+      ],
+      "probabilities_grpo_sft": [
+        0.0010141648817807436,
+        0.13282939791679382,
+        0.8661563992500305
+      ],
+      "preference_for_grpo": -0.6201176196336746,
+      "order_consistent": true
+    },
+    {
+      "topic": "письмо самому себе в будущем",
+      "id": "char-final_test-0012",
+      "seed": 9119,
+      "probabilities_sft_grpo": [
+        0.9999954700469971,
+        3.288744892415707e-06,
+        1.2098616934963502e-06
+      ],
+      "probabilities_grpo_sft": [
+        0.9999954700469971,
+        3.288744892415707e-06,
+        1.2098616934963502e-06
+      ],
+      "preference_for_grpo": 0.0,
+      "order_consistent": true
+    },
+    {
+      "topic": "последний лист на яблоне",
+      "id": "char-final_test-0013",
+      "seed": 9219,
+      "probabilities_sft_grpo": [
+        0.9992344379425049,
+        0.00043041276512667537,
+        0.0003352058120071888
+      ],
+      "probabilities_grpo_sft": [
+        0.9999510049819946,
+        2.144435711670667e-05,
+        2.7535101253306493e-05
+      ],
+      "preference_for_grpo": -5.06488486280432e-05,
+      "order_consistent": true
+    },
+    {
+      "topic": "заброшенная мельница",
+      "id": "char-final_test-0014",
+      "seed": 9319,
+      "probabilities_sft_grpo": [
+        4.382667248137295e-05,
+        0.14804069697856903,
+        0.8519154787063599
+      ],
+      "probabilities_grpo_sft": [
+        0.00037226142012514174,
+        0.9793029427528381,
+        0.02032478339970112
+      ],
+      "preference_for_grpo": 0.8314264705404639,
+      "order_consistent": true
+    },
+    {
+      "topic": "новая книга на столе",
+      "id": "char-final_test-0015",
+      "seed": 9419,
+      "probabilities_sft_grpo": [
+        0.00014800045755691826,
+        0.49992597103118896,
+        0.49992597103118896
+      ],
+      "probabilities_grpo_sft": [
+        0.00022253041970543563,
+        0.14801424741744995,
+        0.8517632484436035
+      ],
+      "preference_for_grpo": -0.3518745005130768,
+      "order_consistent": true
+    },
+    {
+      "topic": "огонёк костра в горах",
+      "id": "char-final_test-0016",
+      "seed": 9519,
+      "probabilities_sft_grpo": [
+        0.0011685708304867148,
+        0.9980282187461853,
+        0.0008031462784856558
+      ],
+      "probabilities_grpo_sft": [
+        0.0016981738153845072,
+        0.9968031644821167,
+        0.0014986329479143023
+      ],
+      "preference_for_grpo": -0.000960270466748625,
+      "order_consistent": false
+    },
+    {
+      "topic": "утро перед дальней дорогой",
+      "id": "char-final_test-0017",
+      "seed": 9619,
+      "probabilities_sft_grpo": [
+        0.0015011626528576016,
+        0.9984858632087708,
+        1.298760253121145e-05
+      ],
+      "probabilities_grpo_sft": [
+        0.0008946795132942498,
+        0.9811351895332336,
+        0.017970118671655655
+      ],
+      "preference_for_grpo": -0.017653902372330776,
+      "order_consistent": false
+    },
+    {
+      "topic": "собака ждёт хозяина",
+      "id": "char-final_test-0018",
+      "seed": 9719,
+      "probabilities_sft_grpo": [
+        0.9901155233383179,
+        0.00017778533219825476,
+        0.009706751443445683
+      ],
+      "probabilities_grpo_sft": [
+        0.6285316944122314,
+        0.23122389614582062,
+        0.14024437963962555
+      ],
+      "preference_for_grpo": 0.05025424130872125,
+      "order_consistent": true
+    },
+    {
+      "topic": "зеркало в пустой комнате",
+      "id": "char-final_test-0019",
+      "seed": 9819,
+      "probabilities_sft_grpo": [
+        7.70798942539841e-06,
+        0.0229771938174963,
+        0.9770151376724243
+      ],
+      "probabilities_grpo_sft": [
+        0.00026118988171219826,
+        0.9997372031211853,
+        1.553092033645953e-06
+      ],
+      "preference_for_grpo": 0.9768867969420398,
+      "order_consistent": true
+    },
+    {
+      "topic": "воздушный змей над лугом",
+      "id": "char-final_test-0020",
+      "seed": 9919,
+      "probabilities_sft_grpo": [
+        0.9998903274536133,
+        0.00010889683471759781,
+        7.337410465879657e-07
+      ],
+      "probabilities_grpo_sft": [
+        0.9998903274536133,
+        0.00010889683471759781,
+        7.337410465879657e-07
+      ],
+      "preference_for_grpo": 0.0,
+      "order_consistent": true
+    },
+    {
+      "topic": "запах свежего хлеба",
+      "id": "char-final_test-0021",
+      "seed": 10019,
+      "probabilities_sft_grpo": [
+        0.0019267064053565264,
+        0.9980586171150208,
+        1.4710583855048753e-05
+      ],
+      "probabilities_grpo_sft": [
+        0.0017630604561418295,
+        0.9132879376411438,
+        0.08494900912046432
+      ],
+      "preference_for_grpo": -0.08485248900524311,
+      "order_consistent": false
+    },
+    {
+      "topic": "старинная фотография",
+      "id": "char-final_test-0022",
+      "seed": 10119,
+      "probabilities_sft_grpo": [
+        0.001926497439853847,
+        0.9979503750801086,
+        0.00012315686035435647
+      ],
+      "probabilities_grpo_sft": [
+        0.00037892060936428607,
+        0.9968211650848389,
+        0.0027998657897114754
+      ],
+      "preference_for_grpo": -0.0019029594623134471,
+      "order_consistent": false
+    },
+    {
+      "topic": "человек сажает дерево",
+      "id": "char-final_test-0023",
+      "seed": 10219,
+      "probabilities_sft_grpo": [
+        0.0019267330644652247,
+        0.9980723857879639,
+        8.299258524857578e-07
+      ],
+      "probabilities_grpo_sft": [
+        0.0016999916406348348,
+        0.9978702068328857,
+        0.0004298251587897539
+      ],
+      "preference_for_grpo": -0.0003155870940076966,
+      "order_consistent": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+.runtime/
+outputs/
+*.zip
+.DS_Store
+
+# Веса, состояния оптимизатора и кэш оценщика.
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.sqlite
+*.sqlite-*
+*.incomplete
+**/checkpoint-*/
+
+# Локальное окружение и служебные записи сервера.
+.env
+.env.*
+V2_WORK_LOG.md
+MANIFEST_IMPROVED.json
+submission*.sha256
+poetry_v2/vendor_inspection/
+artifacts/server_run.json
+artifacts/SERVER_RUN.md
+artifacts/submission_sha256.txt
+artifacts/validation.json
+
+# Для публикации выбран финальный ноутбук GRPO_poetry_improved.ipynb.
+notebooks/GRPO_poetry.ipynb
+artifacts/reward_check.json

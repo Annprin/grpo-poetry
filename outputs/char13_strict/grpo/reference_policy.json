@@ -1,0 +1,7 @@
+{
+  "base_model": "ai-forever/charllama-1.3B",
+  "revision": "c04e5dace803780746e84548e8a463229ea3c196",
+  "sft_adapter": "outputs/char13_strict/sft/best",
+  "method": "disable RL adapter => reference policy",
+  "sft_weights_sha256": "b4c27a21a7f3c4ed1a05be00f112a8fe4cc06d20aaf2c6b5ceffd006b5fcc059"
+}

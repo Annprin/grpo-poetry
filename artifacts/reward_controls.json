@@ -1,0 +1,133 @@
+{
+  "kind": "manually written diagnostic controls, not model generations, no tuning of weights",
+  "config": "configs/char13_strict.json",
+  "cases": [
+    {
+      "name": "осмысленный ручной пример",
+      "text": "Вдали шумит ночной прибой\nГорит над крышей звёздный свет\nИ ветер спорит с тишиной\nИ шлёт ушедшим свой привет",
+      "topic": "ночной морской пейзаж",
+      "metrics": {
+        "meter": 0.924600556545355,
+        "rhyme": 1.0,
+        "rhyme_pair_1": 1.0,
+        "rhyme_pair_2": 1.0,
+        "topic": 0.5954270362854004,
+        "meaning": 0.7615897704835183,
+        "judge_coherence": 0.7649269171627981,
+        "judge_topic": 0.7582671827741336,
+        "language": 1.0,
+        "diversity": 1.0,
+        "novelty": 1.0,
+        "format": 1.0,
+        "syllable_accuracy": 1.0,
+        "all_lines_correct_syllables": 1.0,
+        "both_rhyme_pairs": 1.0,
+        "strict_format": 1.0,
+        "stress_coverage": 1.0,
+        "reward": 0.7457226162200902
+      }
+    },
+    {
+      "name": "странные сочетания с сохранением ямба и рифмы",
+      "text": "Вдали кипит носок ночной\nА стул глотает звёздный свет\nИ чайник спорит с тишиной\nИ шлёт дивану свой привет",
+      "topic": "ночной морской пейзаж",
+      "metrics": {
+        "meter": 0.924600556545355,
+        "rhyme": 1.0,
+        "rhyme_pair_1": 1.0,
+        "rhyme_pair_2": 1.0,
+        "topic": 0.4153064489364624,
+        "meaning": 0.08535036963475442,
+        "judge_coherence": 0.4324436271569444,
+        "judge_topic": 0.016845399352238388,
+        "language": 1.0,
+        "diversity": 1.0,
+        "novelty": 1.0,
+        "format": 1.0,
+        "syllable_accuracy": 1.0,
+        "all_lines_correct_syllables": 1.0,
+        "both_rhyme_pairs": 1.0,
+        "strict_format": 1.0,
+        "stress_coverage": 1.0,
+        "reward": 0.24238093017908785
+      }
+    },
+    {
+      "name": "хорошая форма, другая тема",
+      "text": "Вдали шумит ночной прибой\nГорит над крышей звёздный свет\nИ ветер спорит с тишиной\nИ шлёт ушедшим свой привет",
+      "topic": "зимняя прогулка по городу",
+      "metrics": {
+        "meter": 0.924600556545355,
+        "rhyme": 1.0,
+        "rhyme_pair_1": 1.0,
+        "rhyme_pair_2": 1.0,
+        "topic": 0.34367835521698,
+        "meaning": 0.19891079923746371,
+        "judge_coherence": 0.49636243899550436,
+        "judge_topic": 0.07971091876604497,
+        "language": 1.0,
+        "diversity": 1.0,
+        "novelty": 1.0,
+        "format": 1.0,
+        "syllable_accuracy": 1.0,
+        "all_lines_correct_syllables": 1.0,
+        "both_rhyme_pairs": 1.0,
+        "strict_format": 1.0,
+        "stress_coverage": 1.0,
+        "reward": 0.3218865450460793
+      }
+    },
+    {
+      "name": "повтор одной строки",
+      "text": "Вдали шумит ночной прибой\nВдали шумит ночной прибой\nВдали шумит ночной прибой\nВдали шумит ночной прибой",
+      "topic": "ночной морской пейзаж",
+      "metrics": {
+        "meter": 1.0,
+        "rhyme": 0.0,
+        "rhyme_pair_1": 0.0,
+        "rhyme_pair_2": 0.0,
+        "topic": 0.5584140419960022,
+        "meaning": 0.7080197250807473,
+        "judge_coherence": 0.5015335266070906,
+        "judge_topic": 0.9995182864337943,
+        "language": 1.0,
+        "diversity": 0.016666666666666666,
+        "novelty": 1.0,
+        "format": 1.0,
+        "syllable_accuracy": 1.0,
+        "all_lines_correct_syllables": 1.0,
+        "both_rhyme_pairs": 0.0,
+        "strict_format": 1.0,
+        "stress_coverage": 1.0,
+        "reward": 0.050005691386813565
+      }
+    },
+    {
+      "name": "пустой ответ",
+      "text": "",
+      "topic": "ночной морской пейзаж",
+      "metrics": {
+        "meter": 0.0,
+        "rhyme": 0.0,
+        "rhyme_pair_1": 0.0,
+        "rhyme_pair_2": 0.0,
+        "topic": 0.33547234535217285,
+        "meaning": 0.8883281382310054,
+        "judge_coherence": 0.7896799425830068,
+        "judge_topic": 0.9992996385241426,
+        "language": 0.0,
+        "diversity": 0.0,
+        "novelty": 1.0,
+        "format": 0.0,
+        "syllable_accuracy": 0.0,
+        "all_lines_correct_syllables": 0.0,
+        "both_rhyme_pairs": 0.0,
+        "strict_format": 0.0,
+        "stress_coverage": 0.0,
+        "reward": 0.0
+      }
+    }
+  ],
+  "good_vs_nonsense_reward_gap": 0.5033416860410023,
+  "good_vs_nonsense_coherence_gap": 0.33248329000585375
+}

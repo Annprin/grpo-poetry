@@ -1,0 +1,19 @@
+{
+  "form": "четыре строки, четырёхстопный ямб, ABAB",
+  "scope": "Уровень 3 не требует нескольких схем; основная задача фиксирована до открытия final_test",
+  "test_topics_unchanged": true,
+  "splits": {
+    "train": {
+      "rows": 1748,
+      "sha256": "ee8086be27105526a1c86778d6e004385f4379dda24ae8245535932d4a87209f"
+    },
+    "validation": {
+      "rows": 8,
+      "sha256": "7f830e566ff4da5bb9299bce2e08a37ec67289709072a0ff8f84f1d26833a9b8"
+    },
+    "final_test": {
+      "rows": 24,
+      "sha256": "7a4d6a802b346d1850aa293f2b6c6e95c09577bbfb9f781054ec40582c91801e"
+    }
+  }
+}

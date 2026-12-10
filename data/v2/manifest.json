@@ -1,0 +1,21 @@
+{
+  "test_policy": "final_test не оценивается до записи final_model_frozen.json; старый test используется только как результат v1",
+  "sft_split": "по целым произведениям",
+  "splits": {
+    "train": {
+      "topics": 1930,
+      "rows": 5790,
+      "sha256": "1c305a3b477e2baf4bbae4c160373c384a26c82470de3d504cac3ebfe0fd6958"
+    },
+    "validation": {
+      "topics": 8,
+      "rows": 24,
+      "sha256": "477cc8b1b2264582371dcf8bdd89bbfb32ef29ea00afe463a4e0986b0e4be58c"
+    },
+    "final_test": {
+      "topics": 24,
+      "rows": 72,
+      "sha256": "8d9a980e9285ec24b0c63c6076643ab6957b1e264effa353b60f9d208233a82b"
+    }
+  }
+}

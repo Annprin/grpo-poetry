@@ -1,0 +1,242 @@
+{
+  "00-A": {
+    "stage": "grpo",
+    "id": "char-final_test-0013",
+    "sample": 0
+  },
+  "00-B": {
+    "stage": "sft",
+    "id": "char-final_test-0013",
+    "sample": 0
+  },
+  "01-A": {
+    "stage": "sft",
+    "id": "char-final_test-0001",
+    "sample": 0
+  },
+  "01-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0001",
+    "sample": 0
+  },
+  "02-A": {
+    "stage": "sft",
+    "id": "char-final_test-0016",
+    "sample": 0
+  },
+  "02-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0016",
+    "sample": 0
+  },
+  "03-A": {
+    "stage": "sft",
+    "id": "char-final_test-0021",
+    "sample": 0
+  },
+  "03-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0021",
+    "sample": 0
+  },
+  "04-A": {
+    "stage": "sft",
+    "id": "char-final_test-0012",
+    "sample": 0
+  },
+  "04-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0012",
+    "sample": 0
+  },
+  "05-A": {
+    "stage": "sft",
+    "id": "char-final_test-0008",
+    "sample": 0
+  },
+  "05-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0008",
+    "sample": 0
+  },
+  "06-A": {
+    "stage": "grpo",
+    "id": "char-final_test-0022",
+    "sample": 0
+  },
+  "06-B": {
+    "stage": "sft",
+    "id": "char-final_test-0022",
+    "sample": 0
+  },
+  "07-A": {
+    "stage": "sft",
+    "id": "char-final_test-0018",
+    "sample": 0
+  },
+  "07-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0018",
+    "sample": 0
+  },
+  "08-A": {
+    "stage": "sft",
+    "id": "char-final_test-0007",
+    "sample": 0
+  },
+  "08-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0007",
+    "sample": 0
+  },
+  "09-A": {
+    "stage": "grpo",
+    "id": "char-final_test-0014",
+    "sample": 0
+  },
+  "09-B": {
+    "stage": "sft",
+    "id": "char-final_test-0014",
+    "sample": 0
+  },
+  "10-A": {
+    "stage": "sft",
+    "id": "char-final_test-0000",
+    "sample": 0
+  },
+  "10-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0000",
+    "sample": 0
+  },
+  "11-A": {
+    "stage": "sft",
+    "id": "char-final_test-0015",
+    "sample": 0
+  },
+  "11-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0015",
+    "sample": 0
+  },
+  "12-A": {
+    "stage": "grpo",
+    "id": "char-final_test-0023",
+    "sample": 0
+  },
+  "12-B": {
+    "stage": "sft",
+    "id": "char-final_test-0023",
+    "sample": 0
+  },
+  "13-A": {
+    "stage": "sft",
+    "id": "char-final_test-0006",
+    "sample": 0
+  },
+  "13-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0006",
+    "sample": 0
+  },
+  "14-A": {
+    "stage": "sft",
+    "id": "char-final_test-0003",
+    "sample": 0
+  },
+  "14-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0003",
+    "sample": 0
+  },
+  "15-A": {
+    "stage": "sft",
+    "id": "char-final_test-0010",
+    "sample": 0
+  },
+  "15-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0010",
+    "sample": 0
+  },
+  "16-A": {
+    "stage": "grpo",
+    "id": "char-final_test-0004",
+    "sample": 0
+  },
+  "16-B": {
+    "stage": "sft",
+    "id": "char-final_test-0004",
+    "sample": 0
+  },
+  "17-A": {
+    "stage": "sft",
+    "id": "char-final_test-0009",
+    "sample": 0
+  },
+  "17-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0009",
+    "sample": 0
+  },
+  "18-A": {
+    "stage": "grpo",
+    "id": "char-final_test-0020",
+    "sample": 0
+  },
+  "18-B": {
+    "stage": "sft",
+    "id": "char-final_test-0020",
+    "sample": 0
+  },
+  "19-A": {
+    "stage": "grpo",
+    "id": "char-final_test-0017",
+    "sample": 0
+  },
+  "19-B": {
+    "stage": "sft",
+    "id": "char-final_test-0017",
+    "sample": 0
+  },
+  "20-A": {
+    "stage": "grpo",
+    "id": "char-final_test-0011",
+    "sample": 0
+  },
+  "20-B": {
+    "stage": "sft",
+    "id": "char-final_test-0011",
+    "sample": 0
+  },
+  "21-A": {
+    "stage": "sft",
+    "id": "char-final_test-0005",
+    "sample": 0
+  },
+  "21-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0005",
+    "sample": 0
+  },
+  "22-A": {
+    "stage": "sft",
+    "id": "char-final_test-0019",
+    "sample": 0
+  },
+  "22-B": {
+    "stage": "grpo",
+    "id": "char-final_test-0019",
+    "sample": 0
+  },
+  "23-A": {
+    "stage": "grpo",
+    "id": "char-final_test-0002",
+    "sample": 0
+  },
+  "23-B": {
+    "stage": "sft",
+    "id": "char-final_test-0002",
+    "sample": 0
+  }
+}

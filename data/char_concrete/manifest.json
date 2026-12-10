@@ -1,0 +1,19 @@
+{
+  "form": "четыре строки, четырёхстопный ямб, ABAB",
+  "source": "48 конкретных тем из train первого опыта, составленного до нового test",
+  "source_sha256": "f9be9bfcaa57719c0229e74a608de3d6dcf83c451c9988f86ada1ad96af5834b",
+  "splits": {
+    "train": {
+      "rows": 48,
+      "sha256": "3d51c889f1c2aaded0d3260c6cde102171803444fc435843f649388cdd7724f3"
+    },
+    "validation": {
+      "rows": 8,
+      "sha256": "7f830e566ff4da5bb9299bce2e08a37ec67289709072a0ff8f84f1d26833a9b8"
+    },
+    "final_test": {
+      "rows": 24,
+      "sha256": "7a4d6a802b346d1850aa293f2b6c6e95c09577bbfb9f781054ec40582c91801e"
+    }
+  }
+}

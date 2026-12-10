@@ -1,0 +1,6 @@
+{
+  "best_checkpoint": "outputs/char13/sft/checkpoint-220",
+  "best_eval_loss": 0.6990155577659607,
+  "train_rows": 1756,
+  "validation_rows": 202
+}
